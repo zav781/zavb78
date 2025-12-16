@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messi Profile Layout</title>
+    <style>
+        .body {
+            background-color: #333;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 90%;
+            background-color: #ADD8E6;
+            border: 1px solid #FFD700; 
+            box-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+            border-radius: 8px;
+            overflow: hidden;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .profile-content {
+            padding: 30px;
+            text-align: center; 
+        }
+
+        .profile-image {
+            width: 100%;
+            max-width: 400px;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .section-title {
+            color: #007bff;
+            font-size: 22px;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+        .bio-text {
+            line-height: 1.6;
+            color: #555;
+            text-align: left; 
+            margin-bottom: 20px;
+        }
+
+        .achievements-list {
+            list-style-type: disc;
+            padding-left: 20px;
+            text-align: left;
+            color: #555;
+        }
+
+        .achievements-list li {
+            margin-bottom: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            L. MESSI - PROFIL
+        </div>
+
+        <div class="profile-content">
+            <img src="images.jpg" alt="Lionel Messi" class="profile-image">
+
+            <h2 class="section-title">Biografi Singkat</h2>
+            <p class="bio-text">
+                Lionel Messi (lahir 24 Juni 1987) adalah pemain sepak bola profesional Argentina yang secara luas dianggap sebagai salah satu pemain terhebat sepanjang masa. Ia telah memenangkan rekor delapan penghargaan Ballon d'Or dan merupakan pencetak gol terbanyak sepanjang masa untuk Barcelona dan tim nasional Argentina.
+            </p>
+            
+            <h2 class="section-title">Pencapaian</h2>
+            <ul class="achievements-list">
+                <li>Juara Piala Dunia FIFA 2022</li>
+                <li>4x Juara Liga Champions UEFA</li>
+                <li>8x Pemenang Ballon d'Or</li>
+                <li>10x Juara La Liga</li>
+                <li>1x Juara Copa América</li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>
